@@ -8,21 +8,31 @@
 
 <p>I'm a software engineer based in Shanghai and a core team member of <a href="https://github.com/OpenArkStudio">OpenArkStudio</a>.</p>
 
-<p>I build <strong>C++ networking libraries, server frameworks and Windows tools</strong>, turning problems from everyday engineering into reusable open source projects.</p>
+<p>I build <strong>developer tools, backend services and desktop applications</strong>, turning problems from everyday engineering into useful products and reusable open source projects.</p>
+
+<p>My AI work focuses on <strong>AI-assisted software development, coding-agent workflows and developer automation</strong>. I work with reusable agent skills and project instructions to make AI tools more effective in everyday engineering.</p>
 
 <h3>Open Source Projects</h3>
 
-<p><strong><a href="https://github.com/OpenArkStudio/ark">ARK</a></strong><br>
-A C++20 framework for modular server applications, with plugins, entity data management and cross-process message routing.<br>
-<a href="https://openarkstudio.github.io/ark/">Documentation ↗</a></p>
-
-<p><strong><a href="https://github.com/OpenArkStudio/arknet">ArkNet</a></strong><br>
-A C++20 header-only networking library for TCP, UDP, HTTP, WebSocket and RUDP, with MySQL and Redis clients.<br>
-<a href="https://openarkstudio.github.io/arknet/">Documentation ↗</a></p>
-
-<p><strong><a href="https://github.com/nick2781/nano-installer">Nano Installer</a></strong><br>
-A Rust-based Windows installer builder with custom layouts, multilingual interfaces, upgrades and rollback.<br>
-<a href="https://nick2781.github.io/nano-installer/">Documentation ↗</a></p>
+<table>
+<thead>
+<tr><th align="left">Project</th><th align="left">What it does</th></tr>
+</thead>
+<tbody>
+<tr>
+<td><strong><a href="https://github.com/OpenArkStudio/ark">ARK</a></strong></td>
+<td>A modular server framework with plugins, entity data management and cross-process message routing. <a href="https://openarkstudio.github.io/ark/">Docs ↗</a></td>
+</tr>
+<tr>
+<td><strong><a href="https://github.com/OpenArkStudio/arknet">ArkNet</a></strong></td>
+<td>A header-only networking library for TCP, UDP, HTTP, WebSocket and RUDP, with MySQL and Redis clients. <a href="https://openarkstudio.github.io/arknet/">Docs ↗</a></td>
+</tr>
+<tr>
+<td><strong><a href="https://github.com/nick2781/nano-installer">Nano Installer</a></strong></td>
+<td>A Windows installer builder with custom layouts, multilingual interfaces, upgrades and rollback. <a href="https://nick2781.github.io/nano-installer/">Docs ↗</a></td>
+</tr>
+</tbody>
+</table>
 
 <p>Feedback and contributions are welcome through each project's Issues and Pull Requests.</p>
 
