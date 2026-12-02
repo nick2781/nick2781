@@ -1,30 +1,46 @@
 # Hi, I'm Nick Yang 👋
 
-上海的软件工程师，目前在 [TapTap](https://www.taptap.cn/) 工作，也是 [OpenArkStudio](https://github.com/OpenArkStudio) 核心成员。
+<table>
+<tr>
+<td width="65%" valign="top">
 
-我主要关注 **C++ 网络编程与服务端框架、Windows 工具，以及 AI 辅助开发工具**。喜欢把工程实践中的问题做成可复用的开源项目。
+<h2>Personal</h2>
 
-### 开源项目
+<p>I'm a software engineer based in Shanghai and a core team member of <a href="https://github.com/OpenArkStudio">OpenArkStudio</a>.</p>
 
-| 项目 | 在做什么 |
-| :--- | :--- |
-| **[ARK](https://github.com/OpenArkStudio/ark)** | C++20 模块化服务端框架，提供插件与模块、实体数据管理和跨进程消息路由。 [文档 ↗](https://openarkstudio.github.io/ark/) |
-| **[ArkNet](https://github.com/OpenArkStudio/arknet)** | C++20 纯头文件网络库，支持 TCP、UDP、HTTP、WebSocket、RUDP，以及 MySQL / Redis 客户端。 [文档 ↗](https://openarkstudio.github.io/arknet/) |
-| **[Nano Installer](https://github.com/nick2781/nano-installer)** | 用 Rust 构建的 Windows 安装包工具，将应用打包为单个安装程序，支持自定义界面、多语言、升级与回滚。 [文档 ↗](https://nick2781.github.io/nano-installer/) |
-| **[claudoctor](https://github.com/nick2781/claudoctor)** | 检查 AI 编程助手的 skills 和 CLAUDE.md，找出重复内容、指令冲突和多余的 token 开销。 |
+<p>I build <strong>C++ networking libraries, server frameworks and Windows tools</strong>, turning problems from everyday engineering into reusable open source projects.</p>
 
-欢迎通过项目的 Issues 和 Pull Requests 交流使用反馈、设计思路与改进建议。
+<h3>Open Source Projects</h3>
 
-### 在 TapTap
+<p><strong><a href="https://github.com/OpenArkStudio/ark">ARK</a></strong><br>
+A C++20 framework for modular server applications, with plugins, entity data management and cross-process message routing.<br>
+<a href="https://openarkstudio.github.io/ark/">Documentation ↗</a></p>
 
-[TapTap](https://www.taptap.cn/) 是连接玩家与游戏开发者的游戏平台和社区，帮助玩家发现好游戏，也为开发者提供游戏发行与运营服务。
+<p><strong><a href="https://github.com/OpenArkStudio/arknet">ArkNet</a></strong><br>
+A C++20 header-only networking library for TCP, UDP, HTTP, WebSocket and RUDP, with MySQL and Redis clients.<br>
+<a href="https://openarkstudio.github.io/arknet/">Documentation ↗</a></p>
 
-[TapTap 官网](https://www.taptap.cn/) · [国际版](https://www.taptap.io/) · [开发者服务](https://developer.taptap.cn/)
+<p><strong><a href="https://github.com/nick2781/nano-installer">Nano Installer</a></strong><br>
+A Rust-based Windows installer builder with custom layouts, multilingual interfaces, upgrades and rollback.<br>
+<a href="https://nick2781.github.io/nano-installer/">Documentation ↗</a></p>
 
-### GitHub 动态
+<p>Feedback and contributions are welcome through each project's Issues and Pull Requests.</p>
 
-[![nick2781 的 GitHub 统计：活跃度、贡献、连续记录、近期方向与语言分布](https://gh-stats.com/api/nick2781?widgets=name%2Cgrade%2Cimpact%2Cstreaks%2Cfocus%2Clanguages&collaborators.max_count=1)](https://gh-stats.com)
+<h3>Contact</h3>
 
-### 联系我
+<p><a href="https://github.com/nick2781">GitHub</a> · Email: <code>nickyang4self [at] gmail.com</code></p>
 
-[GitHub](https://github.com/nick2781) · Email: `nickyang4self [at] gmail.com`
+<h2>Company</h2>
+
+<h3>TapTap</h3>
+
+<p>I work at <a href="https://www.taptap.io/">TapTap</a>, a gaming platform and community connecting players with game developers. TapTap helps players discover games and supports developers with publishing and developer services.</p>
+
+<p><a href="https://www.taptap.cn/">China</a> · <a href="https://www.taptap.io/">Global</a> · <a href="https://developer.taptap.cn/">Developer Services</a></p>
+
+</td>
+<td width="35%" valign="top" align="right">
+<a href="https://gh-stats.com"><img src="https://gh-stats.com/api/nick2781?widgets=name%2Cgrade%2Cimpact%2Cstreaks%2Cfocus%2Clanguages&amp;collaborators.max_count=1" alt="nick2781's GitHub stats: activity, impact, streaks, recent focus and languages" width="300"></a>
+</td>
+</tr>
+</table>
