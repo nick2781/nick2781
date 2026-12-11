@@ -51,13 +51,13 @@
 <h2>GitHub Activity</h2>
 
 <p align="left">
-  <a href="https://gh-stats.com"><img align="top" src="https://gh-stats.com/api/nick2781/grade.svg" alt="GitHub profile score and contribution totals" width="380"></a>
-  <a href="https://gh-stats.com"><img align="top" src="https://gh-stats.com/api/nick2781/impact.svg" alt="Contribution timeline over the last six months" width="380"></a>
+  <a href="https://gh-stats.com"><img align="top" src="assets/gh-stats/grade.svg" alt="GitHub profile score and contribution totals" width="380"></a>
+  <a href="https://gh-stats.com"><img align="top" src="assets/gh-stats/impact.svg" alt="Contribution timeline over the last six months" width="380"></a>
 </p>
 <p align="left">
-  <a href="https://gh-stats.com"><img align="top" src="https://gh-stats.com/api/nick2781/streaks.svg" alt="Current and longest contribution streaks" width="380"></a>
-  <a href="https://gh-stats.com"><img align="top" src="https://gh-stats.com/api/nick2781/focus.svg" alt="Recent areas of development focus" width="380"></a>
+  <a href="https://gh-stats.com"><img align="top" src="assets/gh-stats/streaks.svg" alt="Current and longest contribution streaks" width="380"></a>
+  <a href="https://gh-stats.com"><img align="top" src="assets/gh-stats/focus.svg" alt="Recent areas of development focus" width="380"></a>
 </p>
 <p align="left">
-  <a href="https://gh-stats.com"><img align="top" src="https://gh-stats.com/api/nick2781/languages.svg" alt="Programming language distribution" width="380"></a>
+  <a href="https://gh-stats.com"><img align="top" src="assets/gh-stats/languages.svg" alt="Programming language distribution" width="380"></a>
 </p>
