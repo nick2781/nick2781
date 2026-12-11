@@ -16,10 +16,6 @@
 </thead>
 <tbody>
 <tr>
-<td><strong><a href="https://github.com/nick2781/vela">Vela</a></strong></td>
-<td>A native network toolbox for macOS, with real-time traffic analysis, HTTPS debugging, routing and a CLI for automation and AI coding agents. <a href="https://github.com/nick2781/vela/releases/latest">Download ↗</a></td>
-</tr>
-<tr>
 <td><strong><a href="https://github.com/OpenArkStudio/ark">ARK</a></strong></td>
 <td>A modular server framework with plugins, entity data management and cross-process message routing. <a href="https://openarkstudio.github.io/ark/">Docs ↗</a></td>
 </tr>
@@ -30,6 +26,10 @@
 <tr>
 <td><strong><a href="https://github.com/nick2781/nano-installer">Nano Installer</a></strong></td>
 <td>A Windows installer builder with custom layouts, multilingual interfaces, upgrades and rollback. <a href="https://nick2781.github.io/nano-installer/">Docs ↗</a></td>
+</tr>
+<tr>
+<td><strong><a href="https://github.com/nick2781/vela">Vela</a></strong></td>
+<td>A native network toolbox for macOS, with real-time traffic analysis, HTTPS debugging, routing and a CLI for automation and AI coding agents. <a href="https://github.com/nick2781/vela/releases/latest">Download ↗</a></td>
 </tr>
 </tbody>
 </table>
@@ -50,14 +50,14 @@
 
 <h2>GitHub Activity</h2>
 
-<p align="center">
-  <a href="https://gh-stats.com"><img src="https://gh-stats.com/api/nick2781/grade.svg" alt="GitHub profile score and contribution totals" width="380"></a>
-  <a href="https://gh-stats.com"><img src="https://gh-stats.com/api/nick2781/impact.svg" alt="Contribution timeline over the last six months" width="380"></a>
+<p align="left">
+  <a href="https://gh-stats.com"><img align="top" src="https://gh-stats.com/api/nick2781/grade.svg" alt="GitHub profile score and contribution totals" width="380"></a>
+  <a href="https://gh-stats.com"><img align="top" src="https://gh-stats.com/api/nick2781/impact.svg" alt="Contribution timeline over the last six months" width="380"></a>
 </p>
-<p align="center">
-  <a href="https://gh-stats.com"><img src="https://gh-stats.com/api/nick2781/streaks.svg" alt="Current and longest contribution streaks" width="380"></a>
-  <a href="https://gh-stats.com"><img src="https://gh-stats.com/api/nick2781/focus.svg" alt="Recent areas of development focus" width="380"></a>
+<p align="left">
+  <a href="https://gh-stats.com"><img align="top" src="https://gh-stats.com/api/nick2781/streaks.svg" alt="Current and longest contribution streaks" width="380"></a>
+  <a href="https://gh-stats.com"><img align="top" src="https://gh-stats.com/api/nick2781/focus.svg" alt="Recent areas of development focus" width="380"></a>
 </p>
-<p align="center">
-  <a href="https://gh-stats.com"><img src="https://gh-stats.com/api/nick2781/languages.svg" alt="Programming language distribution" width="380"></a>
+<p align="left">
+  <a href="https://gh-stats.com"><img align="top" src="https://gh-stats.com/api/nick2781/languages.svg" alt="Programming language distribution" width="380"></a>
 </p>
