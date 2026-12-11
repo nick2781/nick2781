@@ -1,5 +1,7 @@
 # Hi, I'm Nick Yang 👋
 
+<p><a href="https://nickyang.app/">Personal website ↗</a></p>
+
 <h2>Personal</h2>
 
 <p>I'm a software engineer based in Shanghai and a core team member of <a href="https://github.com/OpenArkStudio">OpenArkStudio</a>.</p>
@@ -46,7 +48,7 @@
 
 <h3>Contact</h3>
 
-<p><a href="https://github.com/nick2781">GitHub</a> · Email: <code>nickyang4self [at] gmail.com</code></p>
+<p><a href="https://nickyang.app/">Website</a> · <a href="https://github.com/nick2781">GitHub</a> · Email: <code>nickyang4self [at] gmail.com</code></p>
 
 <h2>GitHub Activity</h2>
 
