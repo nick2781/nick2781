@@ -12,23 +12,23 @@
     
     <g transform="translate(16, 0)">
       
-    <circle cx="60" cy="86.0" r="44" fill="none" stroke="#e34c26" stroke-width="16" stroke-dasharray="228.9 47.6" stroke-dashoffset="0.0" transform="rotate(-90 60 86.0)" opacity="0.85">
+    <circle cx="60" cy="86.0" r="44" fill="none" stroke="#e34c26" stroke-width="16" stroke-dasharray="223.4 53.1" stroke-dashoffset="0.0" transform="rotate(-90 60 86.0)" opacity="0.85">
       <animate attributeName="stroke-dashoffset" from="276.5" to="0.0" dur="0.8s" fill="freeze" />
     </circle>
-    <circle cx="60" cy="86.0" r="44" fill="none" stroke="#dea584" stroke-width="16" stroke-dasharray="27.9 248.5" stroke-dashoffset="-228.9" transform="rotate(-90 60 86.0)" opacity="0.85">
-      <animate attributeName="stroke-dashoffset" from="47.6" to="-228.9" dur="0.8s" fill="freeze" />
+    <circle cx="60" cy="86.0" r="44" fill="none" stroke="#dea584" stroke-width="16" stroke-dasharray="32.9 243.6" stroke-dashoffset="-223.4" transform="rotate(-90 60 86.0)" opacity="0.85">
+      <animate attributeName="stroke-dashoffset" from="53.1" to="-223.4" dur="0.8s" fill="freeze" />
     </circle>
-    <circle cx="60" cy="86.0" r="44" fill="none" stroke="#bc8cff" stroke-width="16" stroke-dasharray="5.5 270.9" stroke-dashoffset="-256.8" transform="rotate(-90 60 86.0)" opacity="0.85">
-      <animate attributeName="stroke-dashoffset" from="19.6" to="-256.8" dur="0.8s" fill="freeze" />
+    <circle cx="60" cy="86.0" r="44" fill="none" stroke="#bc8cff" stroke-width="16" stroke-dasharray="5.5 270.9" stroke-dashoffset="-256.3" transform="rotate(-90 60 86.0)" opacity="0.85">
+      <animate attributeName="stroke-dashoffset" from="20.2" to="-256.3" dur="0.8s" fill="freeze" />
     </circle>
-    <circle cx="60" cy="86.0" r="44" fill="none" stroke="#f1e05a" stroke-width="16" stroke-dasharray="4.1 272.3" stroke-dashoffset="-262.4" transform="rotate(-90 60 86.0)" opacity="0.85">
-      <animate attributeName="stroke-dashoffset" from="14.1" to="-262.4" dur="0.8s" fill="freeze" />
+    <circle cx="60" cy="86.0" r="44" fill="none" stroke="#f1e05a" stroke-width="16" stroke-dasharray="4.1 272.3" stroke-dashoffset="-261.8" transform="rotate(-90 60 86.0)" opacity="0.85">
+      <animate attributeName="stroke-dashoffset" from="14.7" to="-261.8" dur="0.8s" fill="freeze" />
     </circle>
-    <circle cx="60" cy="86.0" r="44" fill="none" stroke="#f0883e" stroke-width="16" stroke-dasharray="3.0 273.4" stroke-dashoffset="-266.5" transform="rotate(-90 60 86.0)" opacity="0.85">
-      <animate attributeName="stroke-dashoffset" from="10.0" to="-266.5" dur="0.8s" fill="freeze" />
+    <circle cx="60" cy="86.0" r="44" fill="none" stroke="#f0883e" stroke-width="16" stroke-dasharray="3.0 273.4" stroke-dashoffset="-266.0" transform="rotate(-90 60 86.0)" opacity="0.85">
+      <animate attributeName="stroke-dashoffset" from="10.5" to="-266.0" dur="0.8s" fill="freeze" />
     </circle>
-    <circle cx="60" cy="86.0" r="44" fill="none" stroke="#7d8895" stroke-width="16" stroke-dasharray="6.9 269.5" stroke-dashoffset="-269.5" transform="rotate(-90 60 86.0)" opacity="0.85">
-      <animate attributeName="stroke-dashoffset" from="6.9" to="-269.5" dur="0.8s" fill="freeze" />
+    <circle cx="60" cy="86.0" r="44" fill="none" stroke="#7d8895" stroke-width="16" stroke-dasharray="7.5 269.0" stroke-dashoffset="-269.0" transform="rotate(-90 60 86.0)" opacity="0.85">
+      <animate attributeName="stroke-dashoffset" from="7.5" to="-269.0" dur="0.8s" fill="freeze" />
     </circle>
       
     <circle cx="60" cy="86.0" r="28" fill="#1a2230" />
@@ -37,12 +37,12 @@
     <g transform="translate(140, 20.0)">
       <rect width="10" height="10" rx="2" fill="#e34c26" />
       <text x="16" y="9" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#d1d9e0">HTML</text>
-      <text x="210" y="9" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="11" font-weight="600" fill="#7d8895">83%</text>
+      <text x="210" y="9" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="11" font-weight="600" fill="#7d8895">81%</text>
     </g>
     <g transform="translate(140, 42.0)">
       <rect width="10" height="10" rx="2" fill="#dea584" />
       <text x="16" y="9" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#d1d9e0">Rust</text>
-      <text x="210" y="9" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="11" font-weight="600" fill="#7d8895">10%</text>
+      <text x="210" y="9" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="11" font-weight="600" fill="#7d8895">12%</text>
     </g>
     <g transform="translate(140, 64.0)">
       <rect width="10" height="10" rx="2" fill="#bc8cff" />
@@ -62,7 +62,7 @@
     <g transform="translate(140, 130.0)">
       <rect width="10" height="10" rx="2" fill="#7d8895" />
       <text x="16" y="9" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#d1d9e0">Other</text>
-      <text x="210" y="9" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="11" font-weight="600" fill="#7d8895">2%</text>
+      <text x="210" y="9" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="11" font-weight="600" fill="#7d8895">3%</text>
     </g>
     </g><text data-gh-attribution="1" data-gh-h="16" x="190" y="206" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="10" fill="#7d8895" opacity="0.75">Generated with gh-stats.com</text>
   </g>
