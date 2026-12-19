@@ -12,11 +12,11 @@
     
     <g transform="translate(16, 0)">
       
-    <circle cx="60" cy="86.0" r="44" fill="none" stroke="#e34c26" stroke-width="16" stroke-dasharray="223.4 53.1" stroke-dashoffset="0.0" transform="rotate(-90 60 86.0)" opacity="0.85">
+    <circle cx="60" cy="86.0" r="44" fill="none" stroke="#e34c26" stroke-width="16" stroke-dasharray="223.1 53.4" stroke-dashoffset="0.0" transform="rotate(-90 60 86.0)" opacity="0.85">
       <animate attributeName="stroke-dashoffset" from="276.5" to="0.0" dur="0.8s" fill="freeze" />
     </circle>
-    <circle cx="60" cy="86.0" r="44" fill="none" stroke="#dea584" stroke-width="16" stroke-dasharray="32.9 243.6" stroke-dashoffset="-223.4" transform="rotate(-90 60 86.0)" opacity="0.85">
-      <animate attributeName="stroke-dashoffset" from="53.1" to="-223.4" dur="0.8s" fill="freeze" />
+    <circle cx="60" cy="86.0" r="44" fill="none" stroke="#dea584" stroke-width="16" stroke-dasharray="33.2 243.3" stroke-dashoffset="-223.1" transform="rotate(-90 60 86.0)" opacity="0.85">
+      <animate attributeName="stroke-dashoffset" from="53.4" to="-223.1" dur="0.8s" fill="freeze" />
     </circle>
     <circle cx="60" cy="86.0" r="44" fill="none" stroke="#bc8cff" stroke-width="16" stroke-dasharray="5.5 270.9" stroke-dashoffset="-256.3" transform="rotate(-90 60 86.0)" opacity="0.85">
       <animate attributeName="stroke-dashoffset" from="20.2" to="-256.3" dur="0.8s" fill="freeze" />
